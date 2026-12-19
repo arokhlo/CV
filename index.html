@@ -1,236 +1,482 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr Mortaza Zolfpour‑Arokhlo · Full‑Stack Developer &amp; IT Support · CV</title>
-<meta name="description" content="CV and portfolio of Dr Mortaza Zolfpour‑Arokhlo: PhD in Computer Science, full‑stack developer (Python, Django, JavaScript, PostgreSQL) and IT support professional based in Barking, London. Indefinite Leave to Remain, no sponsorship required.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--primary:#1f6e8c;--primary-dark:#0c4e6e;--secondary:#2c7da0;--accent:#ffb347;--gray:#4b6f86;--light-bg:#f8fafc;--shadow:0 10px 25px -5px rgba(0,0,0,.05),0 8px 10px -6px rgba(0,0,0,.02);--t:all .2s ease}
-html{scroll-behavior:smooth}
-body{background:#eef2f5;font-family:'Segoe UI',Roboto,system-ui,-apple-system,sans-serif;padding:2rem 1rem;line-height:1.55;color:#1a2c3e}
-a{color:var(--primary);text-decoration:none}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.cv-container{max-width:1100px;margin:0 auto;background:#fff;border-radius:28px;box-shadow:0 20px 35px -12px rgba(0,0,0,.1);overflow:hidden}
-.cv-inner{padding:2rem 2rem 2.2rem}
-.header{margin-bottom:1.1rem;border-bottom:2px solid #e2edf2;padding-bottom:1.1rem}
-h1{font-size:2.4rem;font-weight:700;color:var(--primary-dark);letter-spacing:-.3px;margin-bottom:.25rem}
-.subhead-line{font-size:1.1rem;font-weight:500;color:var(--secondary);border-left:3px solid var(--accent);padding-left:.8rem;margin-bottom:.9rem}
-.contact-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
-.contact-details{display:flex;flex-wrap:wrap;gap:1.2rem;font-size:.9rem}
-.contact-details a,.contact-details span{color:var(--primary);font-weight:500}
-.contact-details a:hover{color:var(--primary-dark);text-decoration:underline}
-.social-links{display:flex;flex-wrap:wrap;gap:.6rem}
-.social-links a{font-size:.88rem;font-weight:600;background:#f0f4f9;padding:.3rem .9rem;border-radius:40px;transition:var(--t)}
-.social-links a:hover{background:var(--primary);color:#fff}
-.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 0}
-.badge{background:#e8f4ee;color:#1d6b45;font-size:.8rem;font-weight:600;padding:.25rem .85rem;border-radius:40px}
-h2{font-size:1.5rem;font-weight:700;color:var(--primary-dark);margin:1.9rem 0 .9rem;border-left:5px solid var(--accent);padding-left:.9rem}
-h3{font-size:1.05rem;color:#0f3b5c}
-.summary{font-size:1rem;margin:.4rem 0 .8rem;max-width:90ch}
-.callout{background:var(--light-bg);border-left:4px solid var(--accent);padding:1rem 1.2rem;margin:1rem 0;border-radius:12px;font-size:.95rem}
-.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
-.skill-group{background:var(--light-bg);border:1px solid #e0edf2;border-radius:16px;padding:.9rem 1.1rem}
-.skill-group h3{font-size:.95rem;margin-bottom:.5rem}
-.tags{display:flex;flex-wrap:wrap;gap:.35rem}
-.tag{background:#eef2fa;padding:.25rem .8rem;border-radius:40px;font-size:.8rem;font-weight:600;color:#1f5e7a}
-.proj-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
-.proj-head h2{margin-bottom:0}
-.view-toggle{background:transparent;border:1.5px solid var(--primary);color:var(--primary);padding:.3rem 1rem;border-radius:40px;font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)}
-.view-toggle:hover{background:var(--primary);color:#fff}
-.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.4rem;margin:1.2rem 0 .5rem}
-.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #eef2f5;display:flex;flex-direction:column;transition:all .25s}
-.card:hover{transform:translateY(-4px);border-color:#cbdde6}
-.card-accent{height:4px;background:linear-gradient(90deg,var(--primary),var(--accent))}
-.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
-.card-title{font-size:1.15rem;font-weight:700;margin-bottom:.15rem}
-.card-title a{color:var(--primary-dark)}
-.card-title a:hover{text-decoration:underline}
-.card-year{font-size:.75rem;color:var(--gray);margin-bottom:.5rem}
-.card-desc{font-size:.86rem;color:var(--gray);margin-bottom:.9rem;flex:1}
-.tech{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem}
-.tech span{background:#e1ecf4;color:var(--primary);font-size:.7rem;font-weight:600;padding:.2rem .7rem;border-radius:30px}
-.btn{display:inline-block;background:var(--primary);color:#fff;padding:.4rem 1rem;border-radius:40px;font-size:.8rem;font-weight:600;width:fit-content}
-.btn:hover{background:var(--primary-dark)}
-.hidden{display:none}
-ul.plain{padding-left:1.2rem;margin-top:.3rem}
-ul.plain li{margin-bottom:.4rem;font-size:.92rem}
-.item{margin-bottom:.9rem;padding-bottom:.7rem;border-bottom:1px solid #eef2f8}
-.item:last-child{border-bottom:0}
-.item-title{font-weight:800;font-size:1rem;color:#0f3b5c}
-.item-meta{font-size:.82rem;color:#5b7f95;margin:.15rem 0 .3rem}
-.item-desc{font-size:.9rem;color:#2c3e50}
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
-blockquote{background:var(--light-bg);border:1px solid #e0edf2;border-left:4px solid var(--accent);border-radius:14px;padding:1rem 1.2rem;font-size:.92rem}
-blockquote footer{margin-top:.6rem;font-size:.8rem;color:#5b7f95;font-weight:600}
-.ref-note{margin-top:2rem;text-align:center;font-size:.82rem;color:#5b7f95;border-top:1px solid #e2edf2;padding-top:1.2rem}
-@media(max-width:720px){.cv-inner{padding:1.2rem}h1{font-size:1.8rem}.contact-bar{flex-direction:column;align-items:flex-start}}
-@media print{body{background:#fff;padding:0}.cv-container{box-shadow:none;border-radius:0}.view-toggle{display:none}.card,.item,blockquote{break-inside:avoid}#listView{display:none!important}#cardView{display:grid!important}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Professional CV and project portfolio of Dr Mortaza Zolfpour-Arokhlo, PhD in Computer Science, full-stack developer and IT support professional.">
+  <title>Dr Mortaza Zolfpour-Arokhlo | CV &amp; Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    :root {
+      --navy: #10243a;
+      --navy-soft: #183b58;
+      --teal: #1b8290;
+      --teal-pale: #e9f5f5;
+      --gold: #e5ad55;
+      --ink: #1b2c3d;
+      --muted: #627488;
+      --paper: #f3f6f9;
+      --white: #fff;
+      --line: #e1e9ef;
+      --shadow: 0 16px 42px rgba(16, 36, 58, .07);
+      --radius: 20px;
+      --max: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: "DM Sans", sans-serif; line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { color: var(--navy); }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--gold); outline-offset: 3px;
+    }
+    .container { width: min(var(--max), calc(100% - 36px)); margin-inline: auto; }
+    .skip-link {
+      position: absolute; left: 12px; top: -60px; z-index: 1000;
+      padding: 10px 14px; color: var(--navy); background: white; border-radius: 8px;
+    }
+    .skip-link:focus { top: 12px; }
+
+    /* Sticky navigation */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.94); border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+    }
+    .nav-wrap { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--navy); font: 800 1rem Manrope, sans-serif; letter-spacing: -.04em; white-space: nowrap; }
+    .brand span { color: var(--teal); }
+    .nav-links { display: flex; align-items: center; gap: 5px; list-style: none; margin: 0; padding: 0; }
+    .nav-links a {
+      display: inline-flex; padding: 9px 13px; border-radius: 999px;
+      color: var(--muted); font-size: .88rem; font-weight: 700; transition: .2s ease;
+    }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { background: var(--teal-pale); color: var(--navy); }
+    .menu-toggle {
+      display: none; width: 43px; height: 43px; border: 1px solid var(--line);
+      border-radius: 12px; background: white; color: var(--navy); cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden; isolation: isolate;
+      margin: 34px 0 25px; padding: clamp(34px, 6vw, 68px);
+      border-radius: 28px; color: white;
+      background: linear-gradient(125deg, var(--navy), #174b64 62%, var(--teal));
+      box-shadow: 0 22px 55px rgba(16,36,58,.16);
+    }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; z-index: -1; border: 1px solid rgba(255,255,255,.13); border-radius: 50%;
+    }
+    .hero::before { width: 420px; height: 420px; right: -130px; top: -245px; }
+    .hero::after { width: 300px; height: 300px; right: -70px; top: -185px; }
+    .eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 17px; color: #c8e8e8; font-size: .74rem; font-weight: 800; text-transform: uppercase; letter-spacing: .15em; }
+    .eyebrow::before { content: ""; width: 27px; height: 2px; background: var(--gold); }
+    h1, h2, h3 { font-family: Manrope, sans-serif; line-height: 1.22; }
+    .hero h1 { max-width: 850px; margin: 0; font-size: clamp(2.1rem, 5.7vw, 4rem); letter-spacing: -.055em; }
+    .hero-role { margin: 15px 0 7px; color: #e2f2f3; font-size: clamp(1rem, 2vw, 1.28rem); font-weight: 700; }
+    .hero-copy { max-width: 760px; margin: 0; color: rgba(255,255,255,.8); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 25px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      min-height: 44px; padding: 10px 18px; border: 1px solid transparent;
+      border-radius: 999px; font-weight: 800; transition: .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-light { color: var(--navy); background: white; }
+    .button-outline { color: white; border-color: rgba(255,255,255,.45); }
+    .button-outline:hover { color: white; background: rgba(255,255,255,.1); }
+
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; margin-bottom: 38px; }
+    .stat {
+      display: flex; align-items: center; gap: 13px; padding: 17px;
+      background: white; border: 1px solid var(--line); border-radius: 16px;
+    }
+    .stat-icon { display: grid; place-items: center; flex: 0 0 43px; height: 43px; border-radius: 13px; color: var(--teal); background: var(--teal-pale); }
+    .stat strong { display: block; color: var(--navy); font: 800 1.06rem Manrope, sans-serif; }
+    .stat small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.4; }
+
+    /* Sections and panels */
+    .section { padding: 15px 0 42px; scroll-margin-top: 88px; }
+    .section-heading { margin-bottom: 21px; }
+    .kicker { margin: 0 0 6px; color: var(--teal); font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .15em; }
+    .section-heading h2 { margin: 0; color: var(--navy); font-size: clamp(1.65rem, 4vw, 2.35rem); letter-spacing: -.045em; }
+    .section-heading p { max-width: 760px; margin: 9px 0 0; color: var(--muted); }
+    .panel { padding: clamp(20px, 3.5vw, 31px); background: white; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .profile-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 18px; }
+    .profile-copy p { margin: 0; color: #43566a; }
+    .profile-copy p + p { margin-top: 13px; }
+    .callout { margin-top: 19px; padding: 16px 18px; border-left: 3px solid var(--teal); border-radius: 0 13px 13px 0; background: #f0f7f7; color: #43566a; }
+    .callout strong { display: block; margin-bottom: 4px; color: var(--navy); }
+    .focus-list { display: grid; gap: 11px; margin: 0; padding: 0; list-style: none; }
+    .focus-list li { display: flex; gap: 10px; color: #43566a; }
+    .focus-list i { margin-top: 6px; color: var(--teal); }
+
+    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .skill-group { padding: 19px; background: white; border: 1px solid var(--line); border-radius: 16px; }
+    .skill-group h3 { margin: 0 0 12px; color: var(--navy); font-size: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag { padding: 5px 10px; border-radius: 999px; background: #eef4f7; color: #31566c; font-size: .76rem; font-weight: 700; }
+
+    /* Projects */
+    .section-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .view-toggle {
+      padding: 8px 14px; border: 1px solid var(--teal); border-radius: 999px;
+      background: white; color: var(--teal); font: 700 .8rem "DM Sans", sans-serif; cursor: pointer;
+    }
+    .view-toggle:hover { background: var(--teal); color: white; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 18px; }
+    .project-card {
+      display: flex; flex-direction: column; padding: 22px;
+      background: white; border: 1px solid var(--line); border-radius: 18px;
+      box-shadow: 0 7px 25px rgba(16,36,58,.04); transition: .22s ease;
+    }
+    .project-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .project-icon { display: grid; place-items: center; width: 43px; height: 43px; margin-bottom: 14px; border-radius: 13px; background: var(--teal-pale); color: var(--teal); }
+    .project-card h3 { margin: 0; color: var(--navy); font-size: 1.08rem; }
+    .project-year { margin: 4px 0 8px; color: var(--teal); font-size: .77rem; font-weight: 800; }
+    .project-card p { flex: 1; margin: 0 0 14px; color: var(--muted); font-size: .9rem; }
+    .project-card .tags { margin-bottom: 15px; }
+    .project-link { display: inline-flex; align-items: center; gap: 8px; width: fit-content; font-weight: 800; font-size: .88rem; }
+    .subheading { margin: 30px 0 14px; color: var(--navy); font: 800 1.2rem Manrope, sans-serif; }
+    .list-view { margin-top: 18px; padding: 22px 25px; background: white; border: 1px solid var(--line); border-radius: 17px; }
+    .list-view ul { margin: 0; padding-left: 20px; }
+    .list-view li { margin: 8px 0; color: #526579; }
+    .is-hidden { display: none !important; }
+
+    /* Experience, research and education */
+    .timeline { display: grid; }
+    .timeline-item { position: relative; margin-left: 7px; padding: 0 0 22px 24px; border-left: 1px solid #cbd9e2; }
+    .timeline-item:last-child { padding-bottom: 0; border-left-color: transparent; }
+    .timeline-item::before { content: ""; position: absolute; top: 6px; left: -5px; width: 9px; height: 9px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 3px white, 0 0 0 4px var(--teal); }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .item-head strong { color: var(--navy); }
+    .item-date { color: var(--teal); font-size: .82rem; font-weight: 800; }
+    .item-meta { margin: 3px 0 6px; color: var(--muted); font-size: .87rem; font-weight: 600; }
+    .timeline-item p { margin: 0; color: #526579; font-size: .91rem; }
+    .education-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .education-item { padding: 16px; border: 1px solid var(--line); border-radius: 14px; }
+    .education-item strong { display: block; color: var(--navy); }
+    .education-item span { color: var(--muted); font-size: .86rem; }
+    .publication-list { margin: 0; padding-left: 20px; color: #526579; }
+    .publication-list li + li { margin-top: 10px; }
+    .publication-list a { font-weight: 700; }
+
+    .quotes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    blockquote { margin: 0; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 14px; background: white; color: #43566a; font-size: .91rem; }
+    blockquote footer { margin-top: 12px; color: var(--muted); font-size: .78rem; font-weight: 700; }
+
+    /* Privacy-conscious contact */
+    .contact-panel { display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap; }
+    .contact-panel p { max-width: 700px; margin: 7px 0 0; color: var(--muted); }
+    .contact-panel h3 { margin: 0; color: var(--navy); font-size: 1.2rem; }
+    .contact-button { background: var(--navy); color: white; white-space: nowrap; }
+    .contact-button:hover { background: var(--teal); color: white; }
+    .privacy-note { margin: 13px 0 0; color: var(--muted); font-size: .8rem; }
+
+    .page-footer { margin-top: 28px; padding: 23px 0; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: .83rem; }
+    .page-footer p { margin: 3px 0; }
+    .page-footer a { font-weight: 700; }
+
+    @media (max-width: 850px) {
+      .profile-grid { grid-template-columns: 1fr; }
+      .skill-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 26px, var(--max)); }
+      .nav-wrap { min-height: 66px; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links {
+        display: none; position: absolute; top: 66px; left: 0; right: 0;
+        padding: 12px 18px 17px; background: white; border-bottom: 1px solid var(--line);
+        box-shadow: 0 14px 25px rgba(16,36,58,.08); flex-direction: column; align-items: stretch;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { justify-content: center; }
+      .hero { margin-top: 20px; padding: 34px 23px; border-radius: 22px; }
+      .stats { grid-template-columns: 1fr; gap: 9px; margin-bottom: 27px; }
+      .skill-grid, .project-grid, .education-grid, .quotes { grid-template-columns: 1fr; }
+      .section { padding-bottom: 32px; }
+      .panel { border-radius: 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+    @media print {
+      .site-header, .hero-actions, .view-toggle, #contact, .page-footer { display: none !important; }
+      body { padding: 0; background: white; }
+      .container { width: 100%; }
+      .hero { margin: 0 0 18px; box-shadow: none; print-color-adjust: exact; }
+      .panel, .project-card, blockquote { box-shadow: none; break-inside: avoid; }
+      .section { padding: 8px 0; }
+      .is-hidden { display: block !important; }
+      #cardView { display: grid !important; }
+      #listView { display: none !important; }
+    }
+  </style>
 </head>
+
 <body>
-<main class="cv-container">
-<div class="cv-inner">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="header">
-<h1>Dr Mortaza Zolfpour‑Arokhlo</h1>
-<div class="subhead-line">PhD in Computer Science · Full‑Stack Developer · IT Support</div>
-<div class="contact-bar">
-<div class="contact-details">
-<span>📍 London, UK</span>
-</div>
-<nav class="social-links" aria-label="Online profiles">
-<a href="
-  https://www.linkedin.com/in/mortaza-arokhlo/" rel="noopener" target="_blank">LinkedIn</a>
-<a href="https://github.com/arokhlo" rel="noopener" target="_blank">GitHub</a>
-<a href="https://scholar.google.com/citations?user=WBXYhfQAAAAJ&hl=en" rel="noopener" target="_blank">Google Scholar</a>
-<a href="https://arokhlo.github.io/Mortaza-Portfolio-Site" rel="noopener" target="_blank">Portfolio</a>
-</nav>
-</div>
-<div class="badges">
-<span class="badge">✔ Indefinite Leave to Remain – no sponsorship required</span>
-<span class="badge">✔ Persian &amp; Turkish (native) · English (professional)</span>
-<span class="badge">✔ References available on request</span>
-</div>
-</header>
+  <header class="site-header">
+    <nav class="container nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">Dr Mortaza <span>Zolfpour-Arokhlo</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<section aria-labelledby="profile">
-<h2 id="profile">Professional Profile</h2>
-<p class="summary">Full‑stack developer and IT professional with a <strong>PhD in Computer Science</strong> and extensive experience in software development, databases, academic computing and technical support. Completed the 16‑week <strong>AI‑Augmented Full‑Stack Developer Skills Bootcamp</strong> at Code Institute (HTML, CSS, Bootstrap, JavaScript, Python, Django). Designed and delivered <strong>two live bilingual (Persian/English) websites</strong> for community organisations, alongside Django and database projects. Combines practical development skills with a strong research and problem‑solving background, and is seeking <strong>Software Developer and IT Support roles</strong>.</p>
-<div class="callout"><strong>Community impact.</strong> Volunteer developer, IT support and Core Group member at Preston City of Sanctuary; casework, translation and digital support at RAIS Lancaster (Preston); reception and administration at Citizens Advice Barking &amp; Dagenham. Experienced in handling sensitive client information with attention to consent and GDPR.</div>
-</section>
+  <main id="main" class="container">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <span class="eyebrow">Software development · IT support · Research</span>
+      <h1 id="hero-title">Dr Mortaza Zolfpour-Arokhlo</h1>
+      <p class="hero-role">PhD in Computer Science · Full-Stack Developer · IT Support</p>
+      <p class="hero-copy">A software and IT professional combining academic research, practical development experience and community-focused technology support.</p>
+      <div class="hero-actions">
+        <a class="button button-light" href="#projects"><i class="fa-solid fa-code" aria-hidden="true"></i> Explore projects</a>
+        <a class="button button-outline" href="#experience"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Experience</a>
+        <a class="button button-outline" href="#contact"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Get in touch</a>
+      </div>
+    </section>
 
-<section aria-labelledby="skills">
-<h2 id="skills">Technical Skills</h2>
-<div class="skill-groups">
-<div class="skill-group"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Java</span><span class="tag">C#</span><span class="tag">C++</span><span class="tag">PHP</span></div></div>
-<div class="skill-group"><h3>Web development</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap</span><span class="tag">Django</span><span class="tag">WordPress</span><span class="tag">REST APIs</span><span class="tag">JSON</span><span class="tag">CRUD</span></div></div>
-<div class="skill-group"><h3>Databases</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MS SQL Server</span><span class="tag">Oracle</span><span class="tag">Database design &amp; administration</span><span class="tag">SQL querying</span></div></div>
-<div class="skill-group"><h3>Data &amp; reporting</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Microsoft Excel</span></div></div>
-<div class="skill-group"><h3>Tools &amp; practices</h3><div class="tags"><span class="tag">Git &amp; GitHub</span><span class="tag">Visual Studio Code</span><span class="tag">Debugging</span><span class="tag">Testing</span><span class="tag">Technical documentation</span><span class="tag">Heroku</span></div></div>
-<div class="skill-group"><h3>IT support &amp; digital skills</h3><div class="tags"><span class="tag">End‑user support</span><span class="tag">Digital skills training</span><span class="tag">Website maintenance</span><span class="tag">Accessibility</span><span class="tag">GDPR awareness</span></div></div>
-</div>
-</section>
+    <section class="stats" aria-label="Professional highlights">
+      <div class="stat"><span class="stat-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><div><strong>PhD</strong><small>Computer Science</small></div></div>
+      <div class="stat"><span class="stat-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span><div><strong>Full stack</strong><small>Development and databases</small></div></div>
+      <div class="stat"><span class="stat-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span><div><strong>Community</strong><small>Volunteer and digital support</small></div></div>
+    </section>
 
-<section aria-labelledby="projects">
-<div class="proj-head">
-<h2 id="projects">Key Projects</h2>
-<button class="view-toggle" id="toggleViewBtn" type="button" aria-controls="cardView listView">Switch to list view</button>
-</div>
-<div class="portfolio-grid" id="cardView">
-<article class="card"><div class="card-accent"></div><div class="card-body">
-<div class="card-title"><a href="https://iraniancivilcommunity.org/" rel="noopener" target="_blank">Iranian Civil Community</a></div><div class="card-year">2026 · Live website</div>
-<p class="card-desc">Bilingual Persian/English website designed and developed to support the organisation's online presence and serve both language communities.</p>
-<div class="tech"><span>HTML/CSS</span><span>Bilingual (FA/EN)</span><span>Web design</span></div>
-<a class="btn" href="https://iraniancivilcommunity.org/" rel="noopener" target="_blank">Visit site</a></div></article>
+    <section class="section" id="profile">
+      <div class="section-heading">
+        <p class="kicker">Professional overview</p>
+        <h2>Professional Profile</h2>
+        <p>Software development, databases, academic computing and technical support.</p>
+      </div>
+      <div class="profile-grid">
+        <article class="panel profile-copy">
+          <p>Full-stack developer and IT professional with a <strong>PhD in Computer Science</strong> and extensive experience in software development, databases, academic computing and technical support. Completed the 16-week <strong>AI-Augmented Full-Stack Developer Skills Bootcamp</strong> at Code Institute, covering HTML, CSS, Bootstrap, JavaScript, Python and Django.</p>
+          <p>Designed and delivered two live bilingual (Persian/English) websites for community organisations, alongside Django and database projects. Combines practical development skills with a strong research and problem-solving background, and is seeking <strong>Software Developer and IT Support roles</strong>.</p>
+          <div class="callout">
+            <strong><i class="fa-solid fa-hands-helping" aria-hidden="true"></i> Community impact</strong>
+            Volunteer developer, IT support and Core Group member at Preston City of Sanctuary; casework, translation and digital support at RAIS Lancaster; and reception and administration at Citizens Advice Barking &amp; Dagenham. Experienced in handling sensitive client information with attention to consent and GDPR.
+          </div>
+        </article>
+        <aside class="panel">
+          <h3 style="margin:0 0 15px;color:var(--navy)">Key strengths</h3>
+          <ul class="focus-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Full-stack web development</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Database design and administration</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>IT support and end-user assistance</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Research, analytical and problem-solving skills</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Digital inclusion and community support</span></li>
+          </ul>
+          <div class="tags" style="margin-top:20px">
+            <span class="tag">London, UK</span>
+            <span class="tag">No sponsorship required</span>
+            <span class="tag">References on request</span>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-<article class="card"><div class="card-accent"></div><div class="card-body">
-<div class="card-title"><a href="https://preston.cityofsanctuary.org/" rel="noopener" target="_blank">Preston City of Sanctuary</a></div><div class="card-year">2025–2026 · Live website</div>
-<p class="card-desc">Bilingual Persian/English website. Built on earlier voluntary work supporting the website relaunch, its accessibility and wider reach for a refugee‑support charity.</p>
-<div class="tech"><span>HTML/CSS</span><span>Bootstrap</span><span>Accessibility</span><span>Bilingual (FA/EN)</span></div>
-<a class="btn" href="https://preston.cityofsanctuary.org/" rel="noopener" target="_blank">Visit site</a></div></article>
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="kicker">Technical toolkit</p>
+        <h2>Technical Skills</h2>
+        <p>Selected programming languages, frameworks, data tools and IT support capabilities.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-group"><h3><i class="fa-solid fa-terminal" aria-hidden="true"></i> Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Java</span><span class="tag">C#</span><span class="tag">C++</span><span class="tag">PHP</span></div></article>
+        <article class="skill-group"><h3><i class="fa-solid fa-window-maximize" aria-hidden="true"></i> Web development</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap</span><span class="tag">Django</span><span class="tag">WordPress</span><span class="tag">REST APIs</span><span class="tag">JSON</span><span class="tag">CRUD</span></div></article>
+        <article class="skill-group"><h3><i class="fa-solid fa-database" aria-hidden="true"></i> Databases</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MS SQL Server</span><span class="tag">Oracle</span><span class="tag">Database design</span><span class="tag">SQL querying</span></div></article>
+        <article class="skill-group"><h3><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Data and reporting</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Microsoft Excel</span></div></article>
+        <article class="skill-group"><h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools and practices</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Debugging</span><span class="tag">Testing</span><span class="tag">Documentation</span><span class="tag">Heroku</span></div></article>
+        <article class="skill-group"><h3><i class="fa-solid fa-headset" aria-hidden="true"></i> IT support</h3><div class="tags"><span class="tag">End-user support</span><span class="tag">Digital skills training</span><span class="tag">Website maintenance</span><span class="tag">Accessibility</span><span class="tag">GDPR awareness</span></div></article>
+      </div>
+    </section>
 
-<article class="card"><div class="card-accent"></div><div class="card-body">
-<div class="card-title"><a href="https://chinookmusicdbpro-318672ff6425.herokuapp.com/" rel="noopener" target="_blank">Chinook Database System</a></div><div class="card-year">2025 · Full‑stack</div>
-<p class="card-desc">Django music‑store dashboard with complex SQL queries, authentication and PostgreSQL integration for music‑data management. Deployed on Heroku.</p>
-<div class="tech"><span>Django</span><span>Python</span><span>PostgreSQL</span><span>Heroku</span></div>
-<a class="btn" href="https://chinookmusicdbpro-318672ff6425.herokuapp.com/" rel="noopener" target="_blank">Live demo</a></div></article>
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="kicker">Selected work</p>
+        <div class="section-tools">
+          <h2>Key Projects</h2>
+          <button class="view-toggle" id="toggleViewBtn" type="button" aria-controls="cardView listView" aria-pressed="false">Switch to list view</button>
+        </div>
+        <p>Selected websites, full-stack applications and interactive development projects.</p>
+      </div>
 
-<article class="card"><div class="card-accent"></div><div class="card-body">
-<div class="card-title"><a href="https://hackathon-social-platform-0d4a6cd4eda3.herokuapp.com/" rel="noopener" target="_blank">Our Corner Social Platform</a></div><div class="card-year">Team project · Django</div>
-<p class="card-desc">Community platform with user authentication, posts, events and marketplace features.</p>
-<div class="tech"><span>Django</span><span>JavaScript</span><span>PostgreSQL</span></div>
-<a class="btn" href="https://hackathon-social-platform-0d4a6cd4eda3.herokuapp.com/" rel="noopener" target="_blank">Live demo</a></div></article>
+      <div class="project-grid" id="cardView">
+        <article class="project-card"><span class="project-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><h3>Iranian Civil Community</h3><div class="project-year">2026 · Live website</div><p>Bilingual Persian/English website designed and developed to support the organisation's online presence and serve both language communities.</p><div class="tags"><span class="tag">HTML/CSS</span><span class="tag">Bilingual FA/EN</span><span class="tag">Web design</span></div><a class="project-link" href="https://iraniancivilcommunity.org/" target="_blank" rel="noopener noreferrer">Visit website <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+        <article class="project-card"><span class="project-icon"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i></span><h3>Preston City of Sanctuary</h3><div class="project-year">2025–2026 · Live website</div><p>Bilingual Persian/English website. Built on earlier voluntary work supporting the website relaunch, accessibility and wider reach for a refugee-support charity.</p><div class="tags"><span class="tag">HTML/CSS</span><span class="tag">Bootstrap</span><span class="tag">Accessibility</span><span class="tag">Bilingual FA/EN</span></div><a class="project-link" href="https://preston.cityofsanctuary.org/" target="_blank" rel="noopener noreferrer">Visit website <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+        <article class="project-card"><span class="project-icon"><i class="fa-solid fa-music" aria-hidden="true"></i></span><h3>Chinook Database System</h3><div class="project-year">2025 · Full stack</div><p>Django music-store dashboard with complex SQL queries, authentication and PostgreSQL integration for music-data management. Deployed on Heroku.</p><div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">Heroku</span></div><a class="project-link" href="https://chinookmusicdbpro-318672ff6425.herokuapp.com/" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+        <article class="project-card"><span class="project-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span><h3>Our Corner Social Platform</h3><div class="project-year">Team project · Django</div><p>Community platform with user authentication, posts, events and marketplace features.</p><div class="tags"><span class="tag">Django</span><span class="tag">JavaScript</span><span class="tag">PostgreSQL</span></div><a class="project-link" href="https://hackathon-social-platform-0d4a6cd4eda3.herokuapp.com/" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+        <article class="project-card"><span class="project-icon"><i class="fa-solid fa-people-arrows-left-right" aria-hidden="true"></i></span><h3>Diversity &amp; Inclusion Dashboard</h3><div class="project-year">2024 · Front end</div><p>Interactive dashboard promoting workplace diversity, built with front-end technologies.</p><div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Chart.js</span></div><a class="project-link" href="https://arokhlo.github.io/diversity-inclusion-project/" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+        <article class="project-card"><span class="project-icon"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></span><h3>NeoGrocery Pro</h3><div class="project-year">Front-end application</div><p>Grocery management app with 175+ products, real-time cart, discount codes, printable invoices, LocalStorage persistence and versioned JSON export.</p><div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span><span class="tag">LocalStorage</span></div><a class="project-link" href="https://arokhlo.github.io/NeoGroceryPro/" target="_blank" rel="noopener noreferrer">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+      </div>
 
-<article class="card"><div class="card-accent"></div><div class="card-body">
-<div class="card-title"><a href="https://arokhlo.github.io/diversity-inclusion-project/" rel="noopener" target="_blank">Diversity &amp; Inclusion Dashboard</a></div><div class="card-year">2024 · Front‑end</div>
-<p class="card-desc">Interactive dashboard promoting workplace diversity, built with modern front‑end technologies.</p>
-<div class="tech"><span>HTML/CSS</span><span>JavaScript</span><span>Chart.js</span></div>
-<a class="btn" href="https://arokhlo.github.io/diversity-inclusion-project/" rel="noopener" target="_blank">Live demo</a></div></article>
+      <div class="list-view is-hidden" id="listView">
+        <ul>
+          <li><strong><a href="https://iraniancivilcommunity.org/" target="_blank" rel="noopener noreferrer">Iranian Civil Community</a></strong> – bilingual Persian/English live website (2026).</li>
+          <li><strong><a href="https://preston.cityofsanctuary.org/" target="_blank" rel="noopener noreferrer">Preston City of Sanctuary</a></strong> – bilingual live website, relaunch and accessibility (2025–2026).</li>
+          <li><strong><a href="https://chinookmusicdbpro-318672ff6425.herokuapp.com/" target="_blank" rel="noopener noreferrer">Chinook Database System</a></strong> – Django, PostgreSQL and Heroku (2025).</li>
+          <li><strong><a href="https://hackathon-social-platform-0d4a6cd4eda3.herokuapp.com/" target="_blank" rel="noopener noreferrer">Our Corner Social Platform</a></strong> – Django community platform with authentication and events.</li>
+          <li><strong><a href="https://arokhlo.github.io/diversity-inclusion-project/" target="_blank" rel="noopener noreferrer">Diversity &amp; Inclusion Dashboard</a></strong> – interactive front-end dashboard (2024).</li>
+          <li><strong><a href="https://arokhlo.github.io/NeoGroceryPro/" target="_blank" rel="noopener noreferrer">NeoGrocery Pro</a></strong> – client-side shopping app with LocalStorage and discount system.</li>
+        </ul>
+      </div>
+    </section>
 
-<article class="card"><div class="card-accent"></div><div class="card-body">
-<div class="card-title"><a href="https://arokhlo.github.io/NeoGroceryPro/" rel="noopener" target="_blank">NeoGrocery Pro</a></div><div class="card-year">Front‑end</div>
-<p class="card-desc">Grocery management app with 175+ products, real‑time cart, discount codes, printable invoices, LocalStorage persistence and versioned JSON export.</p>
-<div class="tech"><span>HTML/CSS</span><span>JavaScript</span><span>Bootstrap</span><span>LocalStorage</span></div>
-<a class="btn" href="https://arokhlo.github.io/NeoGroceryPro/" rel="noopener" target="_blank">Live demo</a></div></article>
-</div>
+    <section class="section" id="references">
+      <div class="section-heading"><p class="kicker">Professional feedback</p><h2>What Others Say</h2></div>
+      <div class="quotes">
+        <blockquote>
+          “Highly qualified … with outstanding IT skills and experience.” He enabled the website relaunch, made it more accessible, produced publicity material at speed and was instrumental in the 10th-anniversary publication. “Absolutely reliable and trustworthy.”
+          <footer>Dawn Judd, Chair, Preston City of Sanctuary · 11 September 2026</footer>
+        </blockquote>
+        <blockquote>
+          An “invaluable member” of the casework team, offering translation, casework and digital support with a kind, supportive manner. Showed strong administrative skills, understood consent and GDPR, and was punctual, reliable and dependable.
+          <footer>Allanah Hodgkinson, Preston Operations Manager, RAIS Lancaster · 14 August 2026</footer>
+        </blockquote>
+      </div>
+      <p class="privacy-note">Full signed reference letters and referee contact details are available on request.</p>
+    </section>
 
-<div class="hidden" id="listView">
-<ul class="plain">
-<li><strong><a href="https://iraniancivilcommunity.org/" target="_blank" rel="noopener">Iranian Civil Community</a></strong> – bilingual Persian/English live website (2026).</li>
-<li><strong><a href="https://preston.cityofsanctuary.org/" target="_blank" rel="noopener">Preston City of Sanctuary</a></strong> – bilingual live website, relaunch and accessibility (2025–2026).</li>
-<li><strong><a href="https://chinookmusicdbpro-318672ff6425.herokuapp.com/" target="_blank" rel="noopener">Chinook Database System</a></strong> – Django, PostgreSQL, Heroku (2025).</li>
-<li><strong><a href="https://hackathon-social-platform-0d4a6cd4eda3.herokuapp.com/" target="_blank" rel="noopener">Our Corner Social Platform</a></strong> – Django community platform with authentication and events.</li>
-<li><strong><a href="https://arokhlo.github.io/diversity-inclusion-project/" target="_blank" rel="noopener">Diversity &amp; Inclusion Dashboard</a></strong> – interactive front‑end dashboard (2024).</li>
-<li><strong><a href="https://arokhlo.github.io/NeoGroceryPro/" target="_blank" rel="noopener">NeoGrocery Pro</a></strong> – client‑side shopping app with LocalStorage and discount system.</li>
-</ul>
-</div>
-</section>
+    <section class="section" id="experience">
+      <div class="section-heading"><p class="kicker">Career history</p><h2>Professional &amp; Volunteer Experience</h2></div>
+      <div class="panel timeline">
+        <article class="timeline-item"><div class="item-head"><strong>Freelance Website Developer</strong><span class="item-date">2024 – Present</span></div><div class="item-meta">United Kingdom</div><p>Developing and maintaining websites, applying full-stack skills to practical client projects, including two bilingual Persian/English websites.</p></article>
+        <article class="timeline-item"><div class="item-head"><strong>Reception &amp; Administration Volunteer</strong><span class="item-date">October 2026 – Present</span></div><div class="item-meta">Citizens Advice Barking &amp; Dagenham · Wednesdays</div><p>Supporting reception and administrative activities in a community advice service.</p></article>
+        <article class="timeline-item"><div class="item-head"><strong>Volunteer Casework, Translation &amp; Digital Support</strong><span class="item-date">2026</span></div><div class="item-meta">RAIS Lancaster · Preston</div><p>Provided translation, casework assistance and digital/administrative support. Registered clients and handled client information with attention to consent and GDPR.</p></article>
+        <article class="timeline-item"><div class="item-head"><strong>Volunteer Software Developer / IT Support &amp; Core Group Member</strong><span class="item-date">2025 – 2026</span></div><div class="item-meta">Preston City of Sanctuary · Preston, UK</div><p>Contributed to the website relaunch, accessibility and online reach; designed and produced publicity materials; supported the 10th-anniversary publication; helped develop the Experts Group of people with lived experience of the asylum system.</p></article>
+        <article class="timeline-item"><div class="item-head"><strong>Assistant Professor, IT &amp; Software Engineering</strong><span class="item-date">2010 – 2020</span></div><div class="item-meta">Islamic Azad University, Sepidan Branch, Iran</div><p>Taught computing and software-related subjects, supervised student projects and contributed to academic and ICT activities.</p></article>
+      </div>
+    </section>
 
-<section aria-labelledby="refs">
-<h2 id="refs">What Others Say</h2>
-<div class="quotes">
-<blockquote>
-“Highly qualified … with outstanding IT skills and experience.” He enabled the website relaunch, made it more accessible, produced publicity material at speed and was instrumental in the 10th‑anniversary publication. “Absolutely reliable and trustworthy.”
-<footer>Dawn Judd, Chair, Preston City of Sanctuary · 11 September 2026</footer>
-</blockquote>
-<blockquote>
-An “invaluable member” of the casework team, offering translation, casework and digital support with a kind, supportive manner. Showed strong administrative skills, understood consent and GDPR, and was punctual, reliable and dependable.
-<footer>Allanah Hodgkinson, Preston Operations Manager, RAIS Lancaster · 14 August 2026</footer>
-</blockquote>
-</div>
-<p class="item-meta" style="margin-top:.6rem">Full signed reference letters and referee contact details available on request.</p>
-</section>
+    <section class="section" id="research">
+      <div class="section-heading"><p class="kicker">Academic work</p><h2>Research Background</h2></div>
+      <div class="panel">
+        <div class="timeline">
+          <article class="timeline-item"><div class="item-head"><strong>Postdoctoral Researcher</strong><span class="item-date">May – December 2021</span></div><div class="item-meta">Complutense University of Madrid, Spain · Project: Exclusive Smart Cities</div></article>
+          <article class="timeline-item"><div class="item-head"><strong>Postdoctoral Fellow</strong><span class="item-date">2014 – 2015</span></div><div class="item-meta">Universiti Teknologi Malaysia</div><p>Research in multi-agent systems and route-planning algorithms.</p></article>
+        </div>
+        <p style="margin:20px 0 12px;color:#526579">Academic record: <strong>15+ peer-reviewed papers and 220+ citations</strong>. Research interests include AI, machine learning, multi-agent systems, reinforcement learning, route planning and data mining.</p>
+        <ul class="publication-list">
+          <li>Zolfpour-Arokhlo, M. et al. (2014). <a href="https://www.sciencedirect.com/science/article/abs/pii/S0952197614000086" target="_blank" rel="noopener noreferrer">Modelling route planning using Q-learning with multi-agent systems</a> – <em>Engineering Applications of Artificial Intelligence</em>.</li>
+          <li>Zolfpour-Arokhlo, M. et al. (2013). <a href="https://www.sciencedirect.com/science/article/abs/pii/S0957417412010019" target="_blank" rel="noopener noreferrer">Multi-agent supply chain route planning</a> – <em>Expert Systems with Applications</em>.</li>
+          <li>Full publication list: <a href="https://scholar.google.com/citations?user=WBXYhfQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</li>
+        </ul>
+      </div>
+    </section>
 
-<section aria-labelledby="exp">
-<h2 id="exp">Professional &amp; Volunteer Experience</h2>
-<div class="item"><div class="item-title">Freelance Website Developer</div><div class="item-meta">UK · 2024 – Present</div><div class="item-desc">Developing and maintaining websites, applying full‑stack skills to practical client projects, including two bilingual Persian/English sites.</div></div>
-<div class="item"><div class="item-title">Reception &amp; Administration Volunteer – Citizens Advice Barking &amp; Dagenham</div><div class="item-meta">October 2026 – Present · Wednesdays</div><div class="item-desc">Supporting reception and administrative activities in a community advice service.</div></div>
-<div class="item"><div class="item-title">Volunteer Casework, Translation &amp; Digital Support – RAIS Lancaster (Preston)</div><div class="item-meta">2026</div><div class="item-desc">Provided translation, casework assistance and digital/administrative support. Registered clients and handled client information with attention to consent and GDPR.</div></div>
-<div class="item"><div class="item-title">Volunteer Software Developer / IT Support &amp; Core Group Member – Preston City of Sanctuary</div><div class="item-meta">2025 – 2026 · Preston, UK</div><div class="item-desc">Contributed to the website relaunch, accessibility and online reach; designed and produced publicity materials; supported the 10th‑anniversary publication; helped develop the Experts Group of people with lived experience of the asylum system.</div></div>
-<div class="item"><div class="item-title">Assistant Professor, IT &amp; Software Engineering – Islamic Azad University, Sepidan Branch, Iran</div><div class="item-meta">2010 – 2020</div><div class="item-desc">Taught computing and software‑related subjects, supervised student projects and contributed to academic and ICT activities.</div></div>
-</section>
+    <section class="section" id="education">
+      <div class="section-heading"><p class="kicker">Qualifications</p><h2>Education &amp; Professional Development</h2></div>
+      <div class="education-grid">
+        <div class="education-item"><strong>PhD in Computer Science</strong><span>Universiti Teknologi Malaysia · 2009–2013</span></div>
+        <div class="education-item"><strong>MSc in Information Technology Engineering</strong><span>University of Shiraz, Iran · 2006–2008</span></div>
+        <div class="education-item"><strong>MSc in Industrial Engineering</strong><span>Iran · 1997–2000</span></div>
+        <div class="education-item"><strong>BSc in Mathematics</strong><span>Razi University, Kermanshah, Iran · 1990–1994</span></div>
+        <div class="education-item"><strong>AI-Augmented Full-Stack Developer Skills Bootcamp (16 weeks)</strong><span>Code Institute · Awarded 26 November 2025</span></div>
+        <div class="education-item"><strong>Diploma in Full Stack Software Development</strong><span>Code Institute · 2024–2025</span></div>
+        <div class="education-item"><strong>Digital &amp; IT Skills Certifications</strong><span>Warrington &amp; Vale Royal College · 2022–2024</span></div>
+      </div>
+    </section>
 
-<section aria-labelledby="research">
-<h2 id="research">Research Background</h2>
-<div class="item"><div class="item-title">Postdoctoral Researcher – Complutense University of Madrid, Spain</div><div class="item-meta">May – December 2021 · Project: Exclusive Smart Cities</div></div>
-<div class="item"><div class="item-title">Postdoctoral Fellow – Universiti Teknologi Malaysia</div><div class="item-meta">2014 – 2015</div><div class="item-desc">Research in multi‑agent systems and route‑planning algorithms.</div></div>
-<p class="item-desc">Academic record: <strong>15+ peer‑reviewed papers and 220+ citations</strong>. Interests: AI, machine learning, multi‑agent systems, reinforcement learning, route planning and data mining.</p>
-<ul class="plain">
-<li>Zolfpour‑Arokhlo, M. et al. (2014). <a href="https://www.sciencedirect.com/science/article/abs/pii/S0952197614000086" target="_blank" rel="noopener">Modelling route planning using Q‑learning with multi‑agent systems</a> – <em>Engineering Applications of Artificial Intelligence</em>.</li>
-<li>Zolfpour‑Arokhlo, M. et al. (2013). <a href="https://www.sciencedirect.com/science/article/abs/pii/S0957417412010019" target="_blank" rel="noopener">Multi‑agent supply chain route planning</a> – <em>Expert Systems with Applications</em>.</li>
-<li>Full list on <a href="https://scholar.google.com/citations?user=WBXYhfQAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</li>
-</ul>
-</section>
+    <section class="section" id="contact">
+      <div class="section-heading"><p class="kicker">Professional enquiries</p><h2>Get in Touch</h2><p>For opportunities, collaboration and professional enquiries, please contact me through my professional LinkedIn profile.</p></div>
+      <div class="panel contact-panel">
+        <div>
+          <h3>Let's connect professionally</h3>
+          <p>To protect personal contact details, no private email address or mobile number is published on this website. You can send a message through LinkedIn.</p>
+          <p class="privacy-note"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Personal email address and mobile number are intentionally omitted from this public page.</p>
+        </div>
+        <a class="button contact-button" href="https://www.linkedin.com/in/mortaza-arokhlo/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> Contact via LinkedIn</a>
+      </div>
+    </section>
+  </main>
 
-<section aria-labelledby="edu">
-<h2 id="edu">Education &amp; Professional Development</h2>
-<div class="item"><div class="item-title">PhD in Computer Science</div><div class="item-meta">Universiti Teknologi Malaysia · 2009 – 2013</div></div>
-<div class="item"><div class="item-title">MSc in Information Technology Engineering</div><div class="item-meta">University of Shiraz, Iran · 2006 – 2008</div></div>
-<div class="item"><div class="item-title">MSc in Industrial Engineering</div><div class="item-meta">Iran · 1997 – 2000</div></div>
-<div class="item"><div class="item-title">BSc in Mathematics</div><div class="item-meta">Razi University, Kermanshah, Iran · 1990 – 1994</div></div>
-<div class="item"><div class="item-title">AI‑Augmented Full‑Stack Developer Skills Bootcamp (16 weeks)</div><div class="item-meta">Code Institute · Awarded 26 November 2025</div><div class="item-desc">Front‑end development (HTML, CSS, Bootstrap), interactive front‑end development (JavaScript), full‑stack frameworks (Python, Django).</div></div>
-<div class="item"><div class="item-title">Diploma in Full Stack Software Development</div><div class="item-meta">Code Institute · 2024 – 2025</div></div>
-<div class="item"><div class="item-title">Digital &amp; IT Skills Certifications</div><div class="item-meta">Warrington &amp; Vale Royal College · 2022 – 2024</div></div>
-</section>
+  <footer class="page-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Dr Mortaza Zolfpour-Arokhlo. All rights reserved.</p>
+      <p><a href="https://arokhlo.github.io/Mortaza-Portfolio-Site" target="_blank" rel="noopener noreferrer">Portfolio</a> · <a href="https://github.com/arokhlo" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="#home">Back to top ↑</a></p>
+    </div>
+  </footer>
 
-<div class="ref-note">📎 References available on request · <a href="https://arokhlo.github.io/Mortaza-Portfolio-Site">Full portfolio</a> · <a href="https://github.com/arokhlo" rel="noopener" target="_blank">GitHub repositories</a></div>
-</div>
-</main>
+  <script>
+    (() => {
+      const menuButton = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector(".nav-links");
+      const navLinks = [...document.querySelectorAll(".nav-links a")];
+      const sections = [...document.querySelectorAll("main section[id]")];
+      const cards = document.getElementById("cardView");
+      const list = document.getElementById("listView");
+      const toggleButton = document.getElementById("toggleViewBtn");
 
-<script>
-(function(){
-  var cards=document.getElementById('cardView'),list=document.getElementById('listView'),btn=document.getElementById('toggleViewBtn');
-  if(!cards||!list||!btn)return;
-  btn.addEventListener('click',function(){
-    var showList=list.classList.contains('hidden');
-    list.classList.toggle('hidden',!showList);
-    cards.classList.toggle('hidden',showList);
-    btn.textContent=showList?'Switch to card view':'Switch to list view';
-  });
-})();
-</script>
+      // Mobile navigation
+      menuButton.addEventListener("click", () => {
+        const open = navigation.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+        menuButton.innerHTML = open
+          ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+          : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      });
+
+      navLinks.forEach(link => link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation menu");
+        menuButton.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      }));
+
+      // Highlight the navigation item for the section currently in view.
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            navLinks.forEach(link => {
+              if (link.getAttribute("href") === `#${entry.target.id}`) {
+                link.setAttribute("aria-current", "page");
+              } else {
+                link.removeAttribute("aria-current");
+              }
+            });
+          });
+        }, { rootMargin: "-25% 0px -62% 0px" });
+        sections.forEach(section => observer.observe(section));
+      }
+
+      // Switch between project cards and a compact list.
+      toggleButton.addEventListener("click", () => {
+        const listIsVisible = list.classList.contains("is-hidden");
+        list.classList.toggle("is-hidden", !listIsVisible);
+        cards.classList.toggle("is-hidden", listIsVisible);
+        toggleButton.textContent = listIsVisible ? "Switch to card view" : "Switch to list view";
+        toggleButton.setAttribute("aria-pressed", String(listIsVisible));
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    })();
+  </script>
 </body>
 </html>
